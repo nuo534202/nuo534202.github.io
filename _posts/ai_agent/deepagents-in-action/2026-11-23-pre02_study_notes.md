@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Deepagents-In-Action Pre02 学习笔记
+title: Pre02-Skills-Configuration 学习笔记
 tags: [DeepAgents-In-Action]
 permalink: /ai_agent/pre02_study_notes.html
 ---
